@@ -17,9 +17,9 @@ export const SearchForm: React.FC<SearchFormProps> = ({ onSearch }) => {
   const [filters, setFilters] = useState<SearchFilters>({
     type: 'Any',
     minPrice: 0,
-    maxPrice: 0,
+    maxPrice: 1000000,
     minBedrooms: 1,
-    maxBedrooms: 0,
+    maxBedrooms: 5,
     postcode: '',
     dateAfter: '',
   });

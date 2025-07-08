@@ -7,6 +7,10 @@ import { Property, SearchFilters } from '@/types/property';
 import { filterProperties } from '@/utils/filterUtils';
 import propertiesData from '@/data/properties.json';
 
+// Saad Mazhar
+// W20532233
+// 20221804 
+
 const Index = () => {
   // Initialize properties from JSON data
   const [properties] = useState<Property[]>(propertiesData as Property[]);
@@ -45,7 +49,7 @@ const Index = () => {
             Find Your Perfect Home
           </h1>
           <p className="text-xl md:text-2xl text-orange-100 mb-8">
-            Discover exceptional properties in London's finest locations
+            Discover exceptional properties in Sri Lanka's finest locations
           </p>
         </div>
       </section>

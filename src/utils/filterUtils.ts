@@ -44,12 +44,12 @@ export const filterProperties = (properties: Property[], filters: SearchFilters)
 };
 
 /**
- * Format price as British currency with thousands separators
+ * Format price as Sri Lankan currency with thousands separators
  * @param price - Numeric price value
- * @returns Formatted price string (e.g., "£450,000")
+ * @returns Formatted price string (e.g., "Rs. 450,000")
  */
 export const formatPrice = (price: number): string => {
-  return `£${price.toLocaleString()}`;
+  return `Rs. ${price.toLocaleString()}`;
 };
 
 /**

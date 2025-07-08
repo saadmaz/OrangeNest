@@ -1,4 +1,3 @@
-
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Heart, MapPin, Calendar, Home as HomeIcon, Bed } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -217,18 +216,44 @@ const PropertyPage = () => {
                 <p className="text-muted-foreground">
                   <strong>Postcode:</strong> {property.postcode}
                 </p>
-                
-                {/* Placeholder for Google Maps embed */}
-                <div className="aspect-video bg-gradient-to-br from-orange-50 to-orange-100 rounded-lg flex items-center justify-center border-2 border-dashed border-orange-200">
-                  <div className="text-center">
-                    <MapPin className="h-12 w-12 text-orange-300 mx-auto mb-2" />
-                    <p className="text-orange-600 font-medium">Interactive Map</p>
-                    <p className="text-orange-500 text-sm">
-                      {/* TODO: Insert Google Maps iframe here */}
-                      Google Maps integration coming soon
-                    </p>
-                  </div>
+                {/* Google Maps Embed */}
+                <div className="aspect-video rounded-lg overflow-hidden border-2 border-orange-200">
+                  {property.googleMapsUrl ? (
+                    <iframe
+                      src={property.googleMapsUrl.replace('maps.app.goo.gl', 'www.google.com/maps/embed?pb=')}
+                      width="100%"
+                      height="100%"
+                      style={{ border: 0 }}
+                      allowFullScreen={true}
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                      title="Google Map"
+                    />
+                  ) : (
+                    <iframe
+                      src={`https://www.google.com/maps?q=${encodeURIComponent(property.location)}&output=embed`}
+                      width="100%"
+                      height="100%"
+                      style={{ border: 0 }}
+                      allowFullScreen={true}
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                      title="Google Map"
+                    />
+                  )}
                 </div>
+
+                {/* Link to Google Maps */}
+                {property.googleMapsUrl && (
+                  <a
+                    href={property.googleMapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-orange-600 underline"
+                  >
+                    View on Google Maps
+                  </a>
+                )}
               </div>
             </CardContent>
           </Card>
