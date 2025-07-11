@@ -58,7 +58,7 @@
     "postcode": "20000",
     "description": "Charming three-bedroom hillside house with panoramic views of the Hanthana mountain range. Offers a peaceful environment with a spacious veranda and lush garden. Only 10 minutes from Kandy town.",
     "added": "2024-04-12",
-    "picture": "public/images/prop1/3.png",
+    "picture": "/images/prop1/3.png",
     "url": "/property/3",
     "tenure": "Freehold",
     "images": [
@@ -82,7 +82,7 @@
     "postcode": "10370",
     "description": "Cozy one-bedroom flat in a secure residential complex just 400m from the beach. Ideal for young couples or as a holiday rental. Comes with modern amenities and allocated parking.",
     "added": "2024-06-01",
-    "picture": "public/images/prop1/4.png",
+    "picture": "/images/prop1/4.png",
     "url": "/property/4",
     "tenure": "Leasehold",
     "images": [
@@ -106,7 +106,7 @@
     "postcode": "00700",
     "description": "Elegant three-bedroom apartment with high-end finishes in Colombo 7. Located near embassies, top schools, and shopping malls. Secure building with 24/7 security and backup generators.",
     "added": "2024-03-14",
-    "picture": "public/images/prop1/5.png",
+    "picture": "/images/prop1/5.png",
     "url": "/property/5",
     "tenure": "Freehold",
     "images": [
@@ -130,7 +130,7 @@
     "postcode": "10250",
     "description": "Luxury five-bedroom house in Nawala with rooftop terrace and private garden. Includes a home office, solar panels, and double garage. Close to international schools and restaurants.",
     "added": "2024-02-20",
-    "picture": "public/images/prop1/6.png",
+    "picture": "/images/prop1/6.png",
     "url": "/property/6",
     "tenure": "Freehold",
     "images": [
@@ -154,7 +154,7 @@
     "postcode": "80000",
     "description": "Stunning four-bedroom beachfront villa in Unawatuna, fully furnished and move-in ready. Includes infinity pool, garden, and staff quarters. Ideal as a holiday home or boutique Airbnb investment.",
     "added": "2024-05-10",
-    "picture": "public/images/prop1/7.png",
+    "picture": "/images/prop1/7.png",
     "url": "/property/7",
     "tenure": "Freehold",
     "images": [
