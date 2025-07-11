@@ -10,7 +10,7 @@
     "postcode": "10250",
     "description": "Spacious four-bedroom family home in the heart of Nugegoda. Includes a landscaped garden, servant quarters, and indoor parking for two vehicles. Located close to leading schools, supermarkets, and the High Level Road.",
     "added": "2024-06-18",
-    "picture": "public/images/prop1/1.png",
+    "picture": "/images/prop1/1.png",
     "url": "/property/1",
     "tenure": "Freehold",
     "images": [
@@ -34,7 +34,7 @@
     "postcode": "10107",
     "description": "Modern two-bedroom apartment in a luxury high-rise with pool and gym facilities. Located in a secure gated community just minutes from Colombo city centre. Ideal for professionals or small families.",
     "added": "2024-05-20",
-    "picture": "public/images/prop1/2.png",
+    "picture": "/images/prop1/2.png",
     "url": "/property/2",
     "tenure": "Leasehold",
     "images": [
